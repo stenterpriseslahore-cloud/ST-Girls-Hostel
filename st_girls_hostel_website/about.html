@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ST Girls Hostel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-hover);
+        }
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transform: scale(1.05);
+            transition: transform var(--transition-smooth);
+        }
+        .about-image:hover img {
+            transform: scale(1);
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .stat-card {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: white;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(30, 58, 138, 0.2);
+        }
+        .stat-card h3 {
+            color: var(--accent-color);
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        .stat-card p {
+            color: white;
+            font-weight: 500;
+            margin: 0;
+        }
+        @media (max-width: 900px) {
+            .about-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-building-user"></i>
+                ST Girls Hostel
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container animate-fade-in-up">
+            <h2>About ST Girls Hostels</h2>
+            
+            <div class="about-section">
+                <div class="about-content">
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Affiliated with Riphah International University</h3>
+                    <p>We are providing <strong>Luxury Standard Hostels for Girls Only</strong> with a commitment to offering a safe, secure, and matchless environment. Please don't compare us with other hostels in the area!</p>
+                    <p>We have two different branches located in <strong>Gulberg-III</strong>. Both are at a walking distance from Riphah International University Gulberg Campus and the Metro Bus Station. We maintain strict adherence to timings (hostel closed at 9 PM) to ensure your safety and peace of mind.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3>10+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>100%</h3>
+                            <p>Secure & Safe</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="assets/hero.png" alt="ST Girls Hostel Reception">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ST Girls Hostel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

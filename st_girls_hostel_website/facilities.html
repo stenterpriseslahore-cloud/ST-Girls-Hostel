@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilities | ST Girls Hostel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .facility-card {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            background: var(--bg-white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-soft);
+            transition: all var(--transition-smooth);
+            border-bottom: 4px solid transparent;
+        }
+        .facility-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-bottom: 4px solid var(--accent-color);
+        }
+        .icon-wrapper {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.1), rgba(234, 179, 8, 0.1));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem auto;
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            transition: all var(--transition-smooth);
+        }
+        .facility-card:hover .icon-wrapper {
+            background: var(--primary-color);
+            color: var(--accent-color);
+            transform: scale(1.1) rotate(5deg);
+        }
+        .facility-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        .mess-banner {
+            margin-top: 4rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: white;
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(30, 58, 138, 0.2);
+        }
+        .mess-banner h2 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        .mess-banner p {
+            color: white;
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-building-user"></i>
+                ST Girls Hostel
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="facilities.html" class="active">Facilities</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Our Premium Facilities</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem auto;">We provide top-notch amenities to ensure your stay is comfortable, productive, and completely stress-free.</p>
+            
+            <div class="facilities-grid">
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-bed"></i></div>
+                    <h3>Furnished Rooms</h3>
+                    <p>Single beds with side table, foam mattresses, and separate cupboards.</p>
+                </div>
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-plug-circle-check"></i></div>
+                    <h3>Free Utilities</h3>
+                    <p>Fans, lights, iron cloth, microwave, fridge, washing machine, dryer, UPS.</p>
+                </div>
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-broom"></i></div>
+                    <h3>Free Cleaning</h3>
+                    <p>Daily washroom cleaning and free room cleaning service provided.</p>
+                </div>
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Security</h3>
+                    <p>Round the clock security guard and surveillance CCTV cameras.</p>
+                </div>
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-wifi"></i></div>
+                    <h3>High-Speed Internet</h3>
+                    <p>Free 50 MBPS high-speed internet available for everyone.</p>
+                </div>
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-glass-water"></i></div>
+                    <h3>Filtered Water</h3>
+                    <p>Water cooler with filtered water facility available 24/7.</p>
+                </div>
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-snowflake"></i></div>
+                    <h3>AC & Heaters</h3>
+                    <p>AC, room coolers, and heaters/geysers available (billed @ 70/unit via sub-meters).</p>
+                </div>
+                <div class="facility-card card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-hands-holding-child"></i></div>
+                    <h3>24/7 Assistance</h3>
+                    <p>Round the clock staff available for free service and assistance.</p>
+                </div>
+            </div>
+
+            <div class="mess-banner animate-fade-in-up">
+                <h2><i class="fa-solid fa-utensils"></i> Optional Mess Facility</h2>
+                <p>Enjoy home-made lunch and dinner for just Rs 6,500/month (total package Rs 22,000/seat). Free kitchen facility is also available if you prefer to cook yourself.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ST Girls Hostel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

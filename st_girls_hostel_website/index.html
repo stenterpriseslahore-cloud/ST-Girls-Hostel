@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ST Girls Hostel | Luxury Standard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(30, 58, 138, 0.8), rgba(234, 179, 8, 0.7)), url('assets/hero.png') center/cover;
+            color: white;
+            padding-top: 80px;
+            text-align: center;
+        }
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: #fde047;
+            font-weight: 500;
+        }
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+        .badge {
+            background: var(--glass-bg);
+            color: var(--primary-color);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-hover);
+        }
+        .badge i {
+            color: var(--accent-color);
+            font-size: 1.5rem;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        h1.hero-title {
+            color: white;
+            text-shadow: 2px 4px 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-building-user"></i>
+                ST Girls Hostel
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content animate-fade-in-up">
+                <h1 class="hero-title">Luxury Standard Hostels</h1>
+                <p class="hero-subtitle">For Girls Only. Affiliated with Riphah International University Gulberg Campus Lahore.</p>
+                
+                <div class="cta-buttons">
+                    <a href="facilities.html" class="btn btn-primary">View Facilities</a>
+                    <a href="contact.html" class="btn btn-accent">Contact Us Now</a>
+                </div>
+
+                <div class="badges">
+                    <div class="badge">
+                        <i class="fa-solid fa-award"></i>
+                        Over 10 Years Experience
+                    </div>
+                    <div class="badge">
+                        <i class="fa-solid fa-wifi"></i>
+                        Free High-Speed Wi-Fi
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container features-section animate-fade-in-up">
+            <h2>Why Choose ST Girls Hostels?</h2>
+            <p style="text-align: center; color: var(--text-light); max-width: 600px; margin: 0 auto;">Two premium locations in Gulberg-III, walking distance from Riphah International University and Metro Bus Station.</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div class="card" style="text-align: center; border-top: 4px solid var(--primary-color);">
+                    <i class="fa-solid fa-tags" style="font-size: 2.5rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <h3>Competitive Charges</h3>
+                    <p style="font-size: 0.95rem;">Rs 15,000 / seat. Rs 22,000 with 2-time Mess.</p>
+                </div>
+                <div class="card" style="text-align: center; border-top: 4px solid var(--primary-color);">
+                    <i class="fa-solid fa-bolt" style="font-size: 2.5rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <h3>Free Utilities</h3>
+                    <p style="font-size: 0.95rem;">Fans, lights, fridge, microwave, washing machine & UPS.</p>
+                </div>
+                <div class="card" style="text-align: center; border-top: 4px solid var(--primary-color);">
+                    <i class="fa-solid fa-location-dot" style="font-size: 2.5rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <h3>Prime Locations</h3>
+                    <p style="font-size: 0.95rem;">Branch 1 (Opp. Gate 5) & Branch 2 (158 M Gulberg III).</p>
+                </div>
+                <div class="card" style="text-align: center; border-top: 4px solid var(--primary-color);">
+                    <i class="fa-solid fa-shield-halved" style="font-size: 2.5rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <h3>24/7 Security</h3>
+                    <p style="font-size: 0.95rem;">Round the clock security guards and CCTV surveillance.</p>
+                </div>
+                <div class="card" style="text-align: center; border-top: 4px solid var(--primary-color);">
+                    <i class="fa-solid fa-wifi" style="font-size: 2.5rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <h3>Free 50MBPS Wi-Fi</h3>
+                    <p style="font-size: 0.95rem;">High speed internet available for all residents.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
